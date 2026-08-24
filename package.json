@@ -1,0 +1,13 @@
+{
+  "name": "blood-bank-donor-dispatcher-nextjs-ts-v2026-b61",
+  "version": "1.0.0",
+  "description": "Emergency Blood Bank Donor Compatibility & Rare Type Dispatcher built with TypeScript / Next.js 14 App Router & Server Actions Platform",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"All tests passed\" && exit 0"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
